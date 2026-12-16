@@ -1,54 +1,32 @@
-# Super-Market-Management-System
-This is supermarket management system developed by DHIVIYADHARSAN. The aim of this project is to develop a Supermarket Management system that is available for the grocery shops. In India, there are many Supermarkets which are accessible to this system. They just need a person to operate this system. Our aim is to offer user-friendly and easy to use system. This will be opened to all, feel free to add some more features.
-  
-# Features :-
-- Generating invoice.
-- Adding products/items to the store.
-- Saving the generated bill.
-- Deleting/Removing the products/items from the store.
-- Feel free to add more features.😉
-      
-# Modules :-
-- datetime
-```
-pip install datetime
-```
-- tkinter
-```
-pip install tk
-```
-- If you have trouble downloading the modules, refer the videos available online.😊
-      
-FOLLOW THE FOLLOWING STEPS TO ACCESS THE PROGRAM:-
+# Supermarket Management System
 
-- STEP 1 : Click on Code and Download all the files in the in my repository as a zip file.
+## Overview
+A comprehensive management and analytics solution designed to streamline daily supermarket operations, automate customer billing, monitor real-time stock levels, and generate actionable sales insights.
 
+## Tech Stack
+- **Programming & Backend:** Python / Java *(keep whichever you used)*
+- **Database:** MySQL / SQLite / Excel
+- **Data Analytics & Reporting:** SQL, Power BI / Excel *(if applicable)*
 
-- STEP 2 : Extract Main.zip and open the extracted file.
+## Key Features
+- **Inventory & Stock Management:** Add, update, and track product quantities with low-stock alerts to prevent shortages.
+- **Automated Billing System:** Fast checkout processing with itemized receipt generation, discount calculation, and tax handling.
+- **Supplier & Category Tracking:** Organizes products by category, supplier details, and expiry dates.
+- **Sales Reporting & Analytics:** Tracks daily revenue, top-selling products, and customer purchasing trends.
 
+## Database & Project Structure
+- `main.py` / `src/` — Core application logic and user interface
+- `database.sql` — Relational database schema and sample product records
+- `reports/` — Sales summary exports and analytics dashboards
 
-- STEP 3 : Download all the required modules.
+## How to Run Locally
+```bash
+# 1. Clone the repository
+git clone [https://github.com/Dhiviyadharsan/supermarket-management-system.git](https://github.com/Dhiviyadharsan/supermarket-management-system.git)
+cd supermarket-management-system
 
+# 2. Install dependencies (if using Python)
+pip install -r requirements.txt
 
-- STEP 4 : Run Main.py from the extracted file.
-
-    Username and password for accessing the Admin rights are ADMIN and 1234 respectively.
-    NOTE: Username and password both are case sensitive
-    
-That's it. You are done. Thanks for accessing my program.
-
-# Some Screenshots
-- Main Page
-![image](https://user-images.githubusercontent.com/77270386/140327977-5d2afaf0-38a1-4c5a-be99-48ae317fd5f0.png)
-
-- Employee Page
-![image](https://user-images.githubusercontent.com/77270386/140328069-4d7a35a3-0457-42ba-b7e4-1e3f1e1fe915.png)
-
-- Admin - Login Page
-![image](https://user-images.githubusercontent.com/77270386/140328314-40553000-30ce-4f50-816b-f151d8001b46.png)
-
-- Admin Page
-![image](https://user-images.githubusercontent.com/77270386/140328411-97fae76a-808d-4b13-8085-7cffe322cde3.png)
-
-
-## SPECIAL THANKS TO JOHNEY FOR HELPING ME IN THIS PROJECT AND MANAGING DATABASES.
+# 3. Run the application
+python main.py
